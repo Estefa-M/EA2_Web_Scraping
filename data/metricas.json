@@ -1,16 +1,16 @@
 {
   "total_productos": 40,
   "marcas_unicas": 3,
-  "precio_minimo": 107920,
-  "precio_maximo": 279920,
-  "precio_promedio": 151168,
-  "precio_mediana": 111920,
+  "precio_minimo": 134900,
+  "precio_maximo": 359900,
+  "precio_promedio": 200900,
+  "precio_mediana": 139900,
   "disponibles": 40,
   "completitud_pct": 100.0,
   "top_marcas": [
     {
       "marca": "Throwing",
-      "cantidad": 27
+      "cantidad": 24
     },
     {
       "marca": "Skechers",
@@ -18,27 +18,27 @@
     },
     {
       "marca": "New balance",
-      "cantidad": 5
+      "cantidad": 8
     }
   ],
   "rangos_precio": [
     {
       "rango": "Menos de $150.000",
-      "cantidad": 27
+      "cantidad": 24
     },
     {
       "rango": "$150.000 – $250.000",
-      "cantidad": 11
+      "cantidad": 6
     },
     {
       "rango": "$250.000 – $350.000",
-      "cantidad": 2
+      "cantidad": 7
     },
     {
       "rango": "$350.000 o más",
-      "cantidad": 0
+      "cantidad": 3
     }
   ],
-  "fecha_extraccion": "2026-11-26T16:00:16-05:00",
+  "fecha_extraccion": "2026-12-03T15:00:37-05:00",
   "categoria": "https://www.calzatodo.com.co/es/mujeres/tenis/deportivo"
 }
